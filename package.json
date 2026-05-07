@@ -1,0 +1,11 @@
+{
+  "name": "rider-support-chatbot",
+  "version": "1.0.0",
+  "description": "Shadowfax Rider Support Bot — Offers + Escalation via WhatsApp",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
